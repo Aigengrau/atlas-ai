@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env*
+!.env.example
+output/
+.playwright-cli/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/questions/
+*.local
+*.log
